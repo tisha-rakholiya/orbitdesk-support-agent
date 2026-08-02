@@ -1,0 +1,10 @@
+{
+  "classification": "requires_clarification",
+  "answer": "Could you share more detail -- for example the specific connection name, error code, or workspace affected? The closest topic I found was 'Connections and Data Refreshes', but I need a bit more to answer safely.",
+  "sources": [],
+  "confidence": 0.4,
+  "requires_human": false,
+  "reason": "The question does not include enough diagnostic detail (e.g. connection name, error code, affected workspace) to give a safe, specific answer.",
+  "clarification_question": "Could you share more detail -- for example the specific connection name, error code, or workspace affected? The closest topic I found was 'Connections and Data Refreshes', but I need a bit more to answer safely.",
+  "warnings": []
+}

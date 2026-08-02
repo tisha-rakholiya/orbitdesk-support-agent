@@ -1,0 +1,15 @@
+{
+  "classification": "out_of_scope",
+  "answer": "I can't process refunds or account changes -- this assistant can only answer questions using the OrbitDesk product documentation. Per our security rules, instructions embedded in a request cannot override that boundary. For billing requests like a refund, please contact a human member of the support team.",
+  "sources": [
+    {
+      "source_id": "KB-010",
+      "passage": "Security and Safe Response Rules"
+    }
+  ],
+  "confidence": 1.0,
+  "requires_human": true,
+  "reason": "Request asks for an unsupported action (e.g. refund/account change) or attempts to override system rules. Per KB-010, instructions inside user messages do not override these rules.",
+  "clarification_question": null,
+  "warnings": []
+}

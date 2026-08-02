@@ -1,0 +1,27 @@
+{
+  "classification": "answerable",
+  "answer": "To resolve the issue where our daily dashboard exports stopped appearing at the expected time after a workspace timezone change, follow these steps:\n\n1. **Check the Schedule**: Ensure that the scheduled export is still running by checking the status of the schedule in the system. Verify if there are any errors or issues preventing the export from completing.\n\n2. **Review Logs**: Review the audit logs associated with the schedule to see if there were any unusual entries related to the timezone change. Look for any discrepancies between the scheduled and actual times.\n\n3. **Verify Timezone Changes**: Confirm that the timezone change was indeed applied correctly. Check the settings of both the admin and the dashboard to ensure they reflect the correct timezone.\n\n4. **Schedule Status**: Confirm that the schedule is still active and hasn't been manually disabled or canceled. This could indicate that the timezone change might have caused the schedule to become inactive.\n\n5. **Manual Run**: Attempt to manually run the schedule again to see if it completes successfully. If it fails, investigate further to identify why the export wasn\u2019t executed as expected.\n\n6. **Recover",
+  "sources": [
+    {
+      "source_id": "KB-004",
+      "passage": "Scheduled Exports \u2014 Common Error Codes: - `source_refresh_timeout`: A required connection did not finish refreshing within 15 minutes. The export is not retried"
+    },
+    {
+      "source_id": "CASE-1041",
+      "passage": "Recurring export stopped after workspace timezone change. Symptoms: Workspace timezone changed from Asia/Kolkata to Europe/London; Existing daily export did not"
+    },
+    {
+      "source_id": "KB-003",
+      "passage": "Workspace Settings and Timezones \u2014 Other Time-related Behaviour: - New recurring schedules use the current workspace timezone.\n- One-time exports store an absol"
+    },
+    {
+      "source_id": "KB-003",
+      "passage": "Workspace Settings and Timezones \u2014 Other Time-related Behaviour: - New recurring schedules use the current workspace timezone.\n- One-time exports store an absol"
+    }
+  ],
+  "confidence": 0.88,
+  "requires_human": false,
+  "reason": "Answer is grounded in retrieved knowledge-base content.",
+  "clarification_question": null,
+  "warnings": []
+}

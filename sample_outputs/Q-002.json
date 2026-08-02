@@ -1,0 +1,27 @@
+{
+  "classification": "answerable",
+  "answer": "No, you cannot create an API credential as a read-only Viewer.",
+  "sources": [
+    {
+      "source_id": "KB-005",
+      "passage": "API Credentials \u2014 Legacy Personal Tokens: Legacy personal API tokens were removed in OrbitDesk version 4.0. Guidance that tells an Analyst to create a token fro"
+    },
+    {
+      "source_id": "CASE-1058",
+      "passage": "Viewer could not create an API credential. Symptoms: User had the Viewer role; Developer settings were not visible. Resolution: Confirmed that Viewers cannot cr"
+    },
+    {
+      "source_id": "KB-005",
+      "passage": "API Credentials \u2014 Legacy Personal Tokens: Legacy personal API tokens were removed in OrbitDesk version 4.0. Guidance that tells an Analyst to create a token fro"
+    },
+    {
+      "source_id": "KB-002",
+      "passage": "Roles and Permissions \u2014 Permission Failures: If a user sees `permission_denied`, first identify their workspace role and the action they attempted. Do not recom"
+    }
+  ],
+  "confidence": 0.95,
+  "requires_human": false,
+  "reason": "Answer is grounded in retrieved knowledge-base content.",
+  "clarification_question": null,
+  "warnings": []
+}

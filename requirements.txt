@@ -1,0 +1,15 @@
+# Core orchestration
+langgraph>=0.2.0
+
+# Real local models (needed for the actual demo / recorded run)
+sentence-transformers>=3.0.0
+transformers>=4.44.0
+torch>=2.2.0
+accelerate>=0.33.0
+
+# Offline test-double backend + automated tests
+scikit-learn>=1.4.0
+pytest>=8.0.0
+
+# Diagram generation (optional, only needed to regenerate graph_diagram.png)
+matplotlib>=3.8.0
