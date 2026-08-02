@@ -118,7 +118,7 @@ Four responsibilities, each a LangGraph node, sharing one typed state
 | Embedding / retrieval | `sentence-transformers/all-MiniLM-L6-v2` | ~80MB, CPU-only, chosen for low RAM footprint |
 | Generation | `Qwen/Qwen2.5-0.5B-Instruct` | ~1GB as float32 weights, instruction-tuned, CPU-only |
 
-**Exact revisions used:** _fill in after your run —_
+**Exact revisions used:** Qwen/Qwen2.5-0.5B-Instruct @ commit `7ae557604adf67be50417f59c2c2f167def9a775`
 `python -c "from transformers import AutoModelForCausalLM; m = AutoModelForCausalLM.from_pretrained('Qwen/Qwen2.5-0.5B-Instruct'); print(m.config._commit_hash)"`
 
 **Model load time / response latency:** printed automatically by
@@ -127,9 +127,9 @@ your run:
 
 | Metric | Value |
 |---|---|
-| Embedding model load time | ___ s |
-| Generation model load time | ___ s |
-| Average response latency | ___ s |
+| Embedding model load time | 81.61 s |
+| Generation model load time | 177.14 s |
+| Average response latency | 14.17 s |
 
 **Offline confirmation:** after the first run (which downloads the models),
 you can turn off Wi-Fi and re-run `python run_cli.py ask "..."` (without
